@@ -1,0 +1,42 @@
+# Data (Kaggle, ~1.4 GB — no versionar)
+data/*.csv
+data.zip
+
+# Entregas (PDFs y consignas, no van al repo público de código)
+entregas/
+archive/
+
+# Outputs y plots — regenerables por los scripts
+output/
+plots/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# uv
+.uv/
+
+# Outputs regenerables grandes
+output/*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Temp
+*.tmp
+scratchpad/
+

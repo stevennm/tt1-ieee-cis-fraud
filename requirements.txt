@@ -1,0 +1,18 @@
+# TT1 — IEEE-CIS Fraud Detection
+# Versiones probadas (Python 3.13.9, Windows 11, resueltas por uv 2025-07-17).
+# Instalación reproducible: `pip install -r requirements.txt` sobre venv Python 3.11+.
+
+pandas==3.0.3
+numpy==2.5.1
+scikit-learn==1.9.0
+xgboost==3.3.0
+lightgbm==4.6.0
+matplotlib==3.11.0
+seaborn==0.13.2
+reportlab==5.0.0
+optuna==4.9.0
+
+# SHAP se instala aparte por conflicto llvmlite<->Python 3.13:
+#   uv run --with 'shap==0.46.0' python scripts/14_shap_lgbm.py
+# o crear venv con Python 3.11 para SHAP.
+shap==0.46.0
